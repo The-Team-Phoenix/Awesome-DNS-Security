@@ -104,6 +104,7 @@ DNS is a core internet protocol that translates human-readable domain names into
 
 ## DNSSEC (DNS Security Extensions)
 - **[DotMoose DNSSEC Checker](https://dotmoose.com/dnssec-checker/)** - Free browser-based lookup of DS and DNSKEY records and the validating resolver's AD flag; no account required.
+- **[DNSSEC SERVFAIL: broken signatures or broken DNS?](https://runbook-lab.pages.dev/posts/dnssec-servfail-broken-chain-of-trust-doh-checks/)** - Telling a DNSSEC validation failure from an ordinary outage with the AD and CD flags over DNS-over-HTTPS, tested on dnssec-failed.org.
 - **[DNSViz](https://dnsviz.net/)** - A graphical tool for visualizing DNSSEC configurations and issues.
 - **[OpenDNSSEC](https://www.opendnssec.org/)** - A DNSSEC key and zone management tool.
 - **[PowerDNS DNSSEC](https://doc.powerdns.com/authoritative/dnssec/index.html)** - PowerDNS setup guide for enabling DNSSEC.
