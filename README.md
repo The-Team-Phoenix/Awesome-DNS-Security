@@ -65,6 +65,7 @@ DNS is a core internet protocol that translates human-readable domain names into
 - **[dnstop](https://github.com/measurement-factory/dnstop)** - Monitor DNS traffic for analysis and statistics.
 - **[Zeek (formerly Bro)](https://zeek.org/)** - Network analysis framework with a DNS analyzer for security monitoring.
 - **[Case study on DNS anomaly with Zeek](https://sensorfleet.com/2020/09/29/Using-Zeek-to-find-persistent-threats-by-monitoring-DNS.html)** - Using Zeek to find persistent threats by monitoring DNS anomalies.
+- **[SiteWatcher](https://github.com/NikKurkov/sitewatcher)** - Self-hosted site monitor with checks for DNS and IP changes, TLS and domain-registration expiry, and configurable page keywords/defacement indicators.
 - **[Suricata](https://suricata.io/)** - Open-source IDS/IPS with built-in DNS logging and analysis capabilities.
 - **[Passive DNS](https://www.dnsdb.info/)** - Query historical DNS records to understand domain resolution patterns.
 - **[Grafana Teamplate on DNS](https://grafana.com/grafana/dashboards/17171-dns-insights-dns-threat-analysis/)** - DNS analysis template of Grafana uses the prometheus data source.
