@@ -57,6 +57,7 @@ DNS is a core internet protocol that translates human-readable domain names into
 - **[dnssec](https://github.com/themalwarenews/dnssec)** - Performs DNS security audits and takes a DNS IP as user input, which could act as a DNS security scanner.
 - **[EDUdig](https://edudig.se/)** - Web based DNS troubleshooting tool
 - **[IntoDNS.ai](https://intodns.ai)** - AI-powered DNS & email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, MTA-STS, BIMI, and 40+ blacklists with AI-powered fix suggestions. Free API, no signup required.
+- **[AuthFix](https://authfix.app)** - Free, read-only checker for a domain's MX, SPF, DKIM and DMARC records, with a 0–100 score, plain-English findings, and copy-paste DNS records in the optional Fix Kit. Also offers a public JSON API and a remote MCP server. No signup required.
     
 ---
 
