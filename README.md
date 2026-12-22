@@ -57,6 +57,7 @@ DNS is a core internet protocol that translates human-readable domain names into
 - **[dnssec](https://github.com/themalwarenews/dnssec)** - Performs DNS security audits and takes a DNS IP as user input, which could act as a DNS security scanner.
 - **[EDUdig](https://edudig.se/)** - Web based DNS troubleshooting tool
 - **[IntoDNS.ai](https://intodns.ai)** - AI-powered DNS & email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, MTA-STS, BIMI, and 40+ blacklists with AI-powered fix suggestions. Free API, no signup required.
+- **[Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/email-security-scorecard)** - Free edge-powered 6-pillar email & DNS security scorecard (SPF 10-lookup tree, DKIM, DMARC, BIMI, MTA-STS, TLS-RPT), with an MIT starter CLI.
     
 ---
 
