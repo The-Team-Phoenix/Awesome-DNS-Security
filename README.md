@@ -131,6 +131,7 @@ DNS is a core internet protocol that translates human-readable domain names into
 - **[Sub-domain Take over](https://www.hackerone.com/hackerone-community-blog/guide-subdomain-takeovers)** - A Guide To Subdomain Takeovers.
 - **[DNS Evaluation](https://blog.apnic.net/2024/07/01/dns-evolution/)** - History of DNS by Geoff Huston.
 - **[DNS infrastructure resilience](https://github.com/shamimrezasohag/conf-talk-slides/blob/main/slides/my_12_years_journey_of_DNS_Security_btNOG.pdf)** - A case study of 12 years of DNS infrastructure reformation.
+- **[DNS over HTTPS 2026: Cloudflare vs NextDNS vs Quad9 vs Self-Hosted](https://alexi.sh/posts/dns-over-https-implementations-2026)** - Compares DoH resolvers on logging and jurisdiction, and what DoH still leaks to your ISP.
 
 ---
 
